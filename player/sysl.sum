@@ -4,4 +4,5 @@ github.com/sysl-lang/parsing v0.14.1 sha256:a8da830d00560772bc997c0f58d61d22a65f
 github.com/sysl-lang/parsing v0.14.2 sha256:6a71afa1772c34482ca86d0d1af334e49f2fc19cf88356028b86b17335a42bcb
 github.com/sysl-lang/pico2 v0.0.10 sha256:437918886bd8dc21292c785095b5d1a21bdb5e56e0d140a7f4735f58278e991c
 github.com/sysl-lang/pico2 v0.0.11 sha256:6e48490a045764519587dc67047a3582359fbb67246f4099ddfb6d2091e176c4
+github.com/sysl-lang/pico2 v0.0.12 sha256:5543a83aef3c56139766e1f6baee45b7e54f2dfd33cafff9d104a7374bf0a8cd
 github.com/sysl-lang/rp2350 v0.1.1 sha256:570acb0afbb3bac23ec1d45de9a9595ed970742dd8b92969aee1b21e99631f3b
