@@ -120,7 +120,7 @@ private reading() -> usize =
 @export("main")
 boot() -> int =
     if !init()
-        print("the board did not start")
+        println("the board did not start")
         return 1
 
     val text = minuet()
@@ -128,13 +128,13 @@ boot() -> int =
     val song = parse(text) match
         Ok(s) -> s
         Err(d) ->
-            print(explain(text, d))
+            println(explain(text, d))
             return 1
 
     val player: &Synth = synth(song, RATE) match
         Ok(s) -> s
         Err(_) ->
-            print("the score would not render")
+            println("the score would not render")
             return 1
 
     unreset()
@@ -169,7 +169,7 @@ boot() -> int =
         fill(player, &chunk, &written, played, &loops)
 
         if monotonic() >= next_report
-            print("rendered", written, "samples,", underruns, "underruns,", loops, "loops")
+            println("rendered", written, "samples,", underruns, "underruns,", loops, "loops")
             next_report = next_report + 1.s
 end boot
 
